@@ -1,0 +1,5 @@
+{
+    "aws_region": "ap-south-1",
+    "sns_topic_arn": "arn:aws:sns:ap-south-1:946269744275:test-topic.fifo",
+    "sqs_queue_url": "https://sqs.ap-south-1.amazonaws.com/946269744275/test-queue"
+}
