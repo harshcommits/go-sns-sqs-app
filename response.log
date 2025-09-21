@@ -1,0 +1,76 @@
+2025/09/21 22:12:38.704288 Starting application...
+2025/09/21 22:12:38.704377 Loaded configuration: Region=ap-south-1, SNS Topic=arn:aws:sns:ap-south-1:946269744275:test-topic.fifo
+2025/09/21 22:12:38.704520 Publishing 5 messages...
+2025/09/21 22:12:38.704527 Publishing message: Hello from Go! Message #1 at 2025-09-21T22:12:38+05:30
+2025/09/21 22:12:38.948758 Message #1 published with ID: 53bab4a7-1f74-54fa-a7b3-d5ed324a8ab9
+2025/09/21 22:12:39.948842 Publishing message: Hello from Go! Message #2 at 2025-09-21T22:12:39+05:30
+2025/09/21 22:12:40.025156 Message #2 published with ID: 8e174ca9-c67b-502c-83b4-2de3eb3bce6f
+2025/09/21 22:12:41.025354 Publishing message: Hello from Go! Message #3 at 2025-09-21T22:12:41+05:30
+2025/09/21 22:12:41.099182 Message #3 published with ID: 52b9062f-760a-516b-b9cc-67655b4b2f28
+2025/09/21 22:12:42.099384 Publishing message: Hello from Go! Message #4 at 2025-09-21T22:12:42+05:30
+2025/09/21 22:12:42.240314 Message #4 published with ID: 8c0ae52f-7754-53b5-8943-84655a16edf6
+2025/09/21 22:12:43.240665 Publishing message: Hello from Go! Message #5 at 2025-09-21T22:12:43+05:30
+2025/09/21 22:12:43.321568 Message #5 published with ID: 02a8efcc-e2f8-5fec-b54c-8e86cfbbb1af
+2025/09/21 22:12:44.321930 Finished publishing 5 messages
+2025/09/21 22:12:44.321967 Waiting for messages... (will check every 5 seconds, press Ctrl+C to exit)
+2025/09/21 22:12:44.321975 Checking for new messages...
+2025/09/21 22:12:44.589101 Received message: {
+  "Type" : "Notification",
+  "MessageId" : "52b9062f-760a-516b-b9cc-67655b4b2f28",
+  "SequenceNumber" : "10000000000000026000",
+  "TopicArn" : "arn:aws:sns:ap-south-1:946269744275:test-topic.fifo",
+  "Message" : "Hello from Go! Message #3 at 2025-09-21T22:12:41+05:30",
+  "Timestamp" : "2025-09-21T16:42:41.059Z",
+  "UnsubscribeURL" : "https://sns.ap-south-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:ap-south-1:946269744275:test-topic.fifo:490ab022-7d09-468b-8fd7-134b1c236359"
+}
+2025/09/21 22:12:44.613662 Successfully deleted message from queue
+2025/09/21 22:12:44.613686 Received message: {
+  "Type" : "Notification",
+  "MessageId" : "8c0ae52f-7754-53b5-8943-84655a16edf6",
+  "SequenceNumber" : "10000000000000027000",
+  "TopicArn" : "arn:aws:sns:ap-south-1:946269744275:test-topic.fifo",
+  "Message" : "Hello from Go! Message #4 at 2025-09-21T22:12:42+05:30",
+  "Timestamp" : "2025-09-21T16:42:42.134Z",
+  "UnsubscribeURL" : "https://sns.ap-south-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:ap-south-1:946269744275:test-topic.fifo:490ab022-7d09-468b-8fd7-134b1c236359"
+}
+2025/09/21 22:12:44.889304 Successfully deleted message from queue
+2025/09/21 22:12:44.889327 Checking for new messages...
+2025/09/21 22:12:45.196834 Received message: {
+  "Type" : "Notification",
+  "MessageId" : "53bab4a7-1f74-54fa-a7b3-d5ed324a8ab9",
+  "SequenceNumber" : "10000000000000024000",
+  "TopicArn" : "arn:aws:sns:ap-south-1:946269744275:test-topic.fifo",
+  "Message" : "Hello from Go! Message #1 at 2025-09-21T22:12:38+05:30",
+  "Timestamp" : "2025-09-21T16:42:38.928Z",
+  "UnsubscribeURL" : "https://sns.ap-south-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:ap-south-1:946269744275:test-topic.fifo:490ab022-7d09-468b-8fd7-134b1c236359"
+}
+2025/09/21 22:12:45.229247 Successfully deleted message from queue
+2025/09/21 22:12:45.229265 Checking for new messages...
+2025/09/21 22:12:45.298012 Received message: {
+  "Type" : "Notification",
+  "MessageId" : "8e174ca9-c67b-502c-83b4-2de3eb3bce6f",
+  "SequenceNumber" : "10000000000000025000",
+  "TopicArn" : "arn:aws:sns:ap-south-1:946269744275:test-topic.fifo",
+  "Message" : "Hello from Go! Message #2 at 2025-09-21T22:12:39+05:30",
+  "Timestamp" : "2025-09-21T16:42:40.018Z",
+  "UnsubscribeURL" : "https://sns.ap-south-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:ap-south-1:946269744275:test-topic.fifo:490ab022-7d09-468b-8fd7-134b1c236359"
+}
+2025/09/21 22:12:45.413275 Successfully deleted message from queue
+2025/09/21 22:12:45.413304 Checking for new messages...
+2025/09/21 22:12:45.607234 Received message: {
+  "Type" : "Notification",
+  "MessageId" : "02a8efcc-e2f8-5fec-b54c-8e86cfbbb1af",
+  "SequenceNumber" : "10000000000000028000",
+  "TopicArn" : "arn:aws:sns:ap-south-1:946269744275:test-topic.fifo",
+  "Message" : "Hello from Go! Message #5 at 2025-09-21T22:12:43+05:30",
+  "Timestamp" : "2025-09-21T16:42:43.314Z",
+  "UnsubscribeURL" : "https://sns.ap-south-1.amazonaws.com/?Action=Unsubscribe&SubscriptionArn=arn:aws:sns:ap-south-1:946269744275:test-topic.fifo:490ab022-7d09-468b-8fd7-134b1c236359"
+}
+2025/09/21 22:12:45.634655 Successfully deleted message from queue
+2025/09/21 22:12:45.634671 Checking for new messages...
+2025/09/21 22:12:50.827191 No messages received in this poll
+2025/09/21 22:12:50.827204 Checking for new messages...
+2025/09/21 22:12:56.153428 No messages received in this poll
+2025/09/21 22:12:56.153446 Checking for new messages...
+2025/09/21 22:13:01.244426 No messages received in this poll
+2025/09/21 22:13:01.244443 Checking for new messages...
